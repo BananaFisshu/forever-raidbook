@@ -41,6 +41,7 @@ tr:last-child td{border-bottom:0}
 td:first-child{font-weight:600;color:#fff;min-width:9em}
 ul,ol{padding-left:22px}
 li{margin:3px 0}
+main img{display:block;width:100%;max-width:680px;height:auto;margin:14px 0;border-radius:12px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
 .card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
 .card h2{margin:0 0 2px;border:0;padding:0}
@@ -62,7 +63,7 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <section class="tldr"><h2>TL;DR</h2>
 <ul>
 <li><strong>Classic fight, Forever tuning:</strong> three phases at the same thresholds, but she hits much harder, Deep Breath now fires reliably, and new Lair Guards join in phase 2.</li>
-<li><strong>Phase 1 (100–65%):</strong> tank faces her to the north wall; everyone at her sides, never front (breath) or back (tail). Whelps start early, ~94%: cleave them at her side.</li>
+<li><strong>Phase 1 (100–65%):</strong> tank faces her to the north wall; raid on her west flank (see the maps), never front (breath) or back (tail). Whelps start early, ~94%: cleave them at her side.</li>
 <li><strong>Phase 2 (65–40%):</strong> spread 8 yd for Fireball. <strong>Deep Breath: get out of her head-to-tail line</strong> the moment she emotes. Whelps at the cave mouths, Lair Guards away from the raid.</li>
 <li><strong>Stop damage at ~42%</strong> until the main tank is in place for the landing.</li>
 <li><strong>Phase 3 (&lt;40%):</strong> Bellowing Roar fears the raid every ~15 s; only tanks break it (Fear Ward, Tremor Totem, Berserker Rage). Spread so fear doesn't run you over lava cracks.</li>
@@ -70,7 +71,7 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 </ul>
 <p>Read the rest for numbers and role details.</p></section>
 
-<p>One boss, 40 players, attunement required. Kills run about 7–12 minutes (world first 7:02 on the first attempt). Raiders estimate about 6 million health; Blizzard hasn't published it. Nearly all damage is Fire. No Blizzard hotfix has touched Onyxia since the raids opened on 9 December.</p>
+<p>One boss, 40 players, attunement required. Kills run about 7–12 minutes (world first 7:02 on the first attempt). About 6 million health (one raid read 6,044,000; Classic had 1.1 million); Blizzard hasn't published it. Nearly all damage is Fire. No Blizzard hotfix has touched Onyxia since the raids opened on 9 December.</p>
 <h2>What's different from Classic</h2>
 <ul>
 <li>Tuned up for Forever player power: Flame Breath, Wing Buffet and Fireball hit far harder than the old numbers.</li>
@@ -78,8 +79,8 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <li>Whelps come out while she's still on the ground (first pack around 94%), and they are much tougher than in Classic (reports of 33–35k health).</li>
 <li><strong>New: Onyxian Lair Guards</strong> join in phase 2 (elite, ~470k health).</li>
 <li>Greater Fire Protection Potion lasts 2 minutes.</li>
-<li>Reports say she can be taunted in Forever (Classic: immune). Unconfirmed; in one wipe a taunt at the pull put the breath on the raid.</li>
-<li>Sources disagree on whether she is still immune to Fire: Warcraft Tavern says Forever bosses have no immunities, Umbral Market says she is. Fire Mages, test it on the first pull.</li>
+<li>Taunt: several Forever raiders say she can be taunted (Classic: immune), and one tank reports a taunt working in phase 3. Guides written before launch still say she can't. Try it, but don't plan the landing around it; in one wipe a taunt at the pull put the breath on the raid.</li>
+<li>Fire immunity is still disputed: Warcraft Tavern says Forever raid bosses have no damage immunities, and no first-night report mentions Fire spells failing, but two log-based guides list her as immune. Fire Mages: cast one Fireball on the pull and check for "Immune"; switch to Frost if so.</li>
 </ul>
 <h2>Phases</h2>
 <ol>
@@ -87,6 +88,11 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <li><strong>Phase 2, air (65–40%):</strong> she circles the room: Fireballs, Deep Breath, whelps from both egg caves, Lair Guards. Only ranged and instant attacks reach her.</li>
 <li><strong>Phase 3, ground (40%–0):</strong> she lands at the north wall; phase 1 abilities plus Bellowing Roar and Lava Eruption.</li>
 </ol>
+<h2>Positioning maps</h2>
+<p>Top-down sketches, not to scale. North wall at the top, entrance at the bottom, egg caves in the bottom corners. Your raid leader may move groups; the danger zones stay the same.</p>
+<p><a href="img/onyxia-phase-1.svg" target="_blank"><img alt="Phase 1: tank at the north wall, raid on her west flank, nobody behind her tail" src="img/onyxia-phase-1.svg" /></a></p>
+<p><a href="img/onyxia-phase-2.svg" target="_blank"><img alt="Phase 2: middle of the room is the danger zone; tank and melee at each egg cave; Lair Guards tanked at the entrance" src="img/onyxia-phase-2.svg" /></a></p>
+<p><a href="img/onyxia-phase-3.svg" target="_blank"><img alt="Phase 3: same setup as phase 1; lava cracks erupt after each fear, fewer in the middle" src="img/onyxia-phase-3.svg" /></a></p>
 <h2>Abilities</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -143,13 +149,13 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <tr>
 <td>Onyxian Whelps</td>
 <td>1–2</td>
-<td>From both egg caves, last 2 minutes, no fixed count</td>
+<td>From both egg caves, last 2 minutes. In the version the Lair Guards come from, two packs of 20 hatch at the start of phase 2 and again every ~90 s; Forever logs don't count them, but a longer phase 2 means more waves</td>
 <td>Whelp tank per cave, AoE group per side</td>
 </tr>
 <tr>
 <td>Onyxian Lair Guard (new)</td>
 <td>2</td>
-<td>Elite ~470k HP. Blast Nova: 5 s cast, 3,124 Fire within 12 yd. Ignite Weapon: 10 s, each swing splashes 2,499 Fire within 5 yd</td>
+<td>Elite ~470k HP, arrive 33–57 s after she lifts off (about 70% of pulls). Blast Nova: 5 s cast, 3,124 Fire within 12 yd. Ignite Weapon: 10 s, each swing splashes 2,499 Fire within 5 yd</td>
 <td>Tank away from the raid, one at a time; melee leave on Blast Nova</td>
 </tr>
 <tr>
@@ -167,11 +173,21 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <tr>
 <td>Enrage</td>
 <td>–</td>
-<td>Reported hidden timer around 10–12 min; kills near 12 min didn't see it</td>
+<td>Game data shows a 12-minute timer (10 at launch, raised on 10 Dec without a patch note). What it does is unknown; logged pulls ran up to 18 min without it showing</td>
 <td>Don't drag phase 1</td>
 </tr>
 </tbody>
 </table></div>
+<h2>What the kill logs show</h2>
+<p>From 91 logged pulls of 9–11 December (few kills, so treat the kill numbers as rough):</p>
+<ul>
+<li><strong>What kills people:</strong> Fireball 21%, Flame Breath 20%, Deep Breath 19%, whelp melee 15%, Cleave 6%, Fire Nova 5%.</li>
+<li><strong>What starts wipes:</strong> Flame Breath 35% of first deaths. On wipes, nearly two-thirds of phase 1 frontal deaths were players standing in front while every tank was alive.</li>
+<li><strong>Kills got her into the air faster:</strong> a median 31 s sooner than wipes (2:05 vs 2:37), and had fewer whelps loose before liftoff (27% of kills vs 62% of wipes).</li>
+<li><strong>Lair Guards hurt:</strong> pulls where they reached the raid lost a median 13% of the raid in the first 90 s of phase 2, against 3% without them.</li>
+<li><strong>Tanks:</strong> Fire Resistance Aura was up more on kills; tanks often died with big defensives unused. Divine Shield on the tank handed her to non-tanks in about a quarter of cases.</li>
+<li><strong>Gear was not the difference:</strong> average item level 60.8 on kills vs 60.5 on wipes. Kills took 8:50–13:46, median about 12 minutes.</li>
+</ul>
 <h2>Tanks</h2>
 <ul>
 <li><strong>Main tank:</strong> enter first alone and turn her to face the north wall; raid waits at the door until she's turned.</li>
@@ -209,11 +225,13 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <li>Fear Wards and Tremor Totems for phase 3; call "stop at 42" and every Deep Breath.</li>
 <li>Pull the four Onyxian Warders one at a time on the way in, at range (Fire Nova).</li>
 </ul>
-<h2>Open questions</h2>
+<h2>Open questions, status 13 December</h2>
 <ul>
-<li>Her health (~6 million is a player estimate), the enrage timer and what it does.</li>
-<li>Whether she's immune to Fire, and whether taunt works.</li>
-<li>Whether whelp numbers vary by how fast phase 2 goes.</li>
+<li><strong>Health:</strong> about 6 million, now backed by a raid reading 6,044,000. Still not published by Blizzard. <strong>Mostly answered.</strong></li>
+<li><strong>Enrage:</strong> game data shows a 12-minute timer (10 at launch, raised on 10 December). No logged pull has shown it, including wipes that ran 18 minutes, so what it does is unknown. Aim to kill inside 12 minutes anyway. <strong>Partly answered.</strong></li>
+<li><strong>Fire immunity:</strong> still disputed between sources. One Fireball on the pull settles it for your raid. <strong>Open.</strong></li>
+<li><strong>Taunt:</strong> players report it works, including in phase 3; pre-launch guides say it doesn't. Try it, don't rely on it. <strong>Probably yes.</strong></li>
+<li><strong>Whelps vs phase 2 length:</strong> in the version the Lair Guards come from, two packs of 20 hatch at the start of phase 2 and every ~90 s after, so a slow phase 2 brings more waves. Forever logs don't count whelps, so this isn't proven here. <strong>Likely yes.</strong></li>
 </ul>
 <h2>Sources</h2>
 <ul>
