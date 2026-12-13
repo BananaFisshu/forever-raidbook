@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onyxia's Lair – Onyxia</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a><a href="onyxia.html" class="active">Onyxia's Lair</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="onyxia.html" class="active">Onyxia</a></nav></div>
+</header>
+<main>
+<h1>Onyxia's Lair – Onyxia</h1>
+<p class="meta">Updated Dec 13, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Classic fight, Forever tuning:</strong> three phases at the same thresholds, but she hits much harder, Deep Breath now fires reliably, and new Lair Guards join in phase 2.</li>
+<li><strong>Phase 1 (100–65%):</strong> tank faces her to the north wall; everyone at her sides, never front (breath) or back (tail). Whelps start early, ~94%: cleave them at her side.</li>
+<li><strong>Phase 2 (65–40%):</strong> spread 8 yd for Fireball. <strong>Deep Breath: get out of her head-to-tail line</strong> the moment she emotes. Whelps at the cave mouths, Lair Guards away from the raid.</li>
+<li><strong>Stop damage at ~42%</strong> until the main tank is in place for the landing.</li>
+<li><strong>Phase 3 (&lt;40%):</strong> Bellowing Roar fears the raid every ~15 s; only tanks break it (Fear Ward, Tremor Totem, Berserker Rage). Spread so fear doesn't run you over lava cracks.</li>
+<li><strong>Bring:</strong> Drakefire Amulet in your bags to enter; Greater Fire Protection Potions (they last 2 min in Forever: one in phase 2, one in phase 3).</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>One boss, 40 players, attunement required. Kills run about 7–12 minutes (world first 7:02 on the first attempt). Raiders estimate about 6 million health; Blizzard hasn't published it. Nearly all damage is Fire. No Blizzard hotfix has touched Onyxia since the raids opened on 9 December.</p>
+<h2>What's different from Classic</h2>
+<ul>
+<li>Tuned up for Forever player power: Flame Breath, Wing Buffet and Fireball hit far harder than the old numbers.</li>
+<li>Deep Breath was "cleaned up": she now uses it reliably, about once per air phase, instead of rarely.</li>
+<li>Whelps come out while she's still on the ground (first pack around 94%), and they are much tougher than in Classic (reports of 33–35k health).</li>
+<li><strong>New: Onyxian Lair Guards</strong> join in phase 2 (elite, ~470k health).</li>
+<li>Greater Fire Protection Potion lasts 2 minutes.</li>
+<li>Reports say she can be taunted in Forever (Classic: immune). Unconfirmed; in one wipe a taunt at the pull put the breath on the raid.</li>
+<li>Sources disagree on whether she is still immune to Fire: Warcraft Tavern says Forever bosses have no immunities, Umbral Market says she is. Fire Mages, test it on the first pull.</li>
+</ul>
+<h2>Phases</h2>
+<ol>
+<li><strong>Phase 1, ground (100–65%):</strong> tank and spank at the north wall, early whelps.</li>
+<li><strong>Phase 2, air (65–40%):</strong> she circles the room: Fireballs, Deep Breath, whelps from both egg caves, Lair Guards. Only ranged and instant attacks reach her.</li>
+<li><strong>Phase 3, ground (40%–0):</strong> she lands at the north wall; phase 1 abilities plus Bellowing Roar and Lava Eruption.</li>
+</ol>
+<h2>Abilities</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>Phase</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flame Breath</td>
+<td>1, 3</td>
+<td>2 s cast, 45 yd 120° front cone, 4,921–6,325 Fire (~6,000 per hit in logs)</td>
+<td>Only the tank in front; heavy tank healing</td>
+</tr>
+<tr>
+<td>Wing Buffet</td>
+<td>1, 3</td>
+<td>1 s cast, 20 yd front cone, 2,814–4,684 and knockback</td>
+<td>Tank back to the wall</td>
+</tr>
+<tr>
+<td>Knock Away</td>
+<td>1, 3</td>
+<td>Knockback, −25% threat on the tank</td>
+<td>Off-tank stays second on threat</td>
+</tr>
+<tr>
+<td>Tail Sweep</td>
+<td>1, 3</td>
+<td>30 yd rear cone, 600–1,000 Physical and knockback</td>
+<td>Nobody behind her</td>
+</tr>
+<tr>
+<td>Cleave</td>
+<td>1, 3</td>
+<td>Hits up to 10 targets in front</td>
+<td>Nobody in front</td>
+</tr>
+<tr>
+<td>Fireball</td>
+<td>2</td>
+<td>3 s cast, 2,671–2,952 Fire to everyone within 8 yd of a marked spot; 33 casts in the world-first kill, a third of all damage and its only deaths</td>
+<td>Spread 8 yd; heal targets fast</td>
+</tr>
+<tr>
+<td>Deep Breath</td>
+<td>2</td>
+<td>5 s cast after "Onyxia takes in a deep breath..."; 1,275–1,725 Fire per hit in a straight lane across the room</td>
+<td>Leave her head-to-tail line at once; never stand in the middle or under her</td>
+</tr>
+<tr>
+<td>Onyxian Whelps</td>
+<td>1–2</td>
+<td>From both egg caves, last 2 minutes, no fixed count</td>
+<td>Whelp tank per cave, AoE group per side</td>
+</tr>
+<tr>
+<td>Onyxian Lair Guard (new)</td>
+<td>2</td>
+<td>Elite ~470k HP. Blast Nova: 5 s cast, 3,124 Fire within 12 yd. Ignite Weapon: 10 s, each swing splashes 2,499 Fire within 5 yd</td>
+<td>Tank away from the raid, one at a time; melee leave on Blast Nova</td>
+</tr>
+<tr>
+<td>Bellowing Roar</td>
+<td>3</td>
+<td>1.5 s cast, 4 s raid fear, every ~10–30 s (~15 s in the first kill)</td>
+<td>Fear Ward/Tremor/Berserker Rage on tanks only</td>
+</tr>
+<tr>
+<td>Lava Eruption</td>
+<td>3</td>
+<td>After each roar, cracks erupt: 3,780 Fire within 10 yd, 1,313–1,687 within 5 yd</td>
+<td>Spread before the roar; centre has fewer cracks</td>
+</tr>
+<tr>
+<td>Enrage</td>
+<td>–</td>
+<td>Reported hidden timer around 10–12 min; kills near 12 min didn't see it</td>
+<td>Don't drag phase 1</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Tanks</h2>
+<ul>
+<li><strong>Main tank:</strong> enter first alone and turn her to face the north wall; raid waits at the door until she's turned.</li>
+<li><strong>Off-tank:</strong> stay second on threat for Knock Away.</li>
+<li><strong>Whelp tanks:</strong> one warrior per egg cave; hold whelps at the cave mouth for AoE, and stay at the cave in phase 3 for stragglers.</li>
+<li><strong>Lair Guards:</strong> the main tank (free while she's in the air) or a fourth tank takes them, away from the raid.</li>
+<li><strong>Phase 3:</strong> main tank picks her up the moment she lands at the north wall; Fear Ward on the main tank, cooldowns on landing.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Assign 2–3 healers to the main tank only in phases 1 and 3; Flame Breath lands ~6,000 at a time.</li>
+<li>Stand at the side walls level with her body, spread 8 yd in phase 2.</li>
+<li>Phase 2: heal Fireball targets and whelp tanks; keep everyone high, since a Fireball plus a grazing Deep Breath kills low players.</li>
+<li>Phase 3: HoTs on the tank before each fear.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Hit from her flanks, level with her body: never the head (Cleave, breath) or the tail (Tail Sweep).</li>
+<li>Phase 1: cleave early whelps at her side.</li>
+<li>Phase 2: run to the whelp tank on your side and kill whelps; leave when a Lair Guard starts Blast Nova.</li>
+<li>Phase 3: back to her side; if feared, come straight back and avoid cracks.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Side walls in phases 1 and 3, spread 8 yd in phase 2.</li>
+<li>Don't open before the tank has a lead; Hunters, Rogues and Mages use Feign Death, Vanish or Ice Block to drop threat.</li>
+<li>Phase 2: you carry the damage on her; <strong>hold at ~42%</strong> until the main tank is ready, then push to 40%.</li>
+<li>Watch for her turning; leave the Deep Breath lane first, DPS second.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>40 players: about 3–4 tanks, 8–12 healers, the rest DPS with plenty of AoE.</li>
+<li>Everyone needs the <strong>Drakefire Amulet in their bags</strong> to enter (worn, it gives +15 Fire resistance).</li>
+<li>Greater Fire Protection Potions: one in phase 2, one in phase 3. Fire Resistance Totem/Aura; Fire resistance gear matters most for the main tank.</li>
+<li>Fear Wards and Tremor Totems for phase 3; call "stop at 42" and every Deep Breath.</li>
+<li>Pull the four Onyxian Warders one at a time on the way in, at range (Fire Nova).</li>
+</ul>
+<h2>Open questions</h2>
+<ul>
+<li>Her health (~6 million is a player estimate), the enrage timer and what it does.</li>
+<li>Whether she's immune to Fire, and whether taunt works.</li>
+<li>Whether whelp numbers vary by how fast phase 2 goes.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://umbralmarket.com/forever/guides/onyxias-lair/onyxia" target="_blank" rel="noopener">Umbral Market: Onyxia (world-first log data)</a></li>
+<li><a href="https://wowforeverprogress.com/en/raids/onyxias-lair/onyxia" target="_blank" rel="noopener">WoW Forever Progress: Onyxia kills</a></li>
+<li><a href="https://www.warcrafttavern.com/forever/guides/onyxias-lair/" target="_blank" rel="noopener">Warcraft Tavern: Onyxia's Lair (Forever)</a></li>
+<li><a href="https://classicwowforever.com/boss-guides/onyxia/" target="_blank" rel="noopener">Classic WoW Forever: Onyxia guide</a></li>
+<li><a href="https://kami-labs.fr/en/wow-forever/onyxia-wow-forever-6-millions-pv-kill-conteste/" target="_blank" rel="noopener">Kami Labs: 6 million HP and a disputed kill</a></li>
+<li><a href="https://www.icy-veins.com/wow-forever/news/think-you-can-handle-onyxia-wow-forever-changes-might-surprise-you/" target="_blank" rel="noopener">Icy Veins: Forever changes to Onyxia</a></li>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard: WoW Forever hotfixes</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>
