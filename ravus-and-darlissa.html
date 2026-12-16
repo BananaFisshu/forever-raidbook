@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps – Ravus and Darlissa</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+main img{display:block;width:100%;max-width:680px;height:auto;margin:14px 0;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html" class="active">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a><a href="onyxia.html">Onyxia's Lair</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="barrow-deeps.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a><a href="ravus-and-darlissa.html" class="active">Ravus and Darlissa</a><a href="dellynar-songwood.html">Del'lynar Songwood</a><a href="sonya-darkhallow.html">Sonya Darkhallow</a><a href="umbrinoth.html">Umbrinoth (hidden)</a></nav></div>
+</header>
+<main>
+<h1>Barrow Deeps – Ravus and Darlissa</h1>
+<p class="meta">Updated Dec 16, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>One shared health pool:</strong> hit either demon; they die together.</li>
+<li><strong>Two tanks, one per boss, bosses more than 30 yd apart.</strong> Ravish (~9,200–10,200 Physical every ~13 s) kills anyone who isn’t a tank.</li>
+<li><strong>Out With a Bang</strong> (from 0:10, every 30 s, one player per boss): run to the edge within 6 s. It leaves a Shadow pool; never stand in pools.</li>
+<li><strong>Primal Attraction</strong> (from 0:20, every 40 s, one player per boss): the player farthest from that boss is charmed and walks to it. Root, stun, slow or fear them and get them to half health to break it. If they reach the boss, Heartbreak kills them.</li>
+<li><strong>Healers:</strong> bring 3. Passion Nova (~2,500 Shadow to everyone within 30 yd of a boss, every ~20 s) is the biggest raid damage.</li>
+<li><strong>Bring:</strong> Shadow resistance, Greater Shadow Protection Potions, plenty of roots and stuns.</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>Two sayaad (an incubus and a succubus) in the Vord’anaar Prison, behind the Brooch door. You can fight them before or after Del’lynar Songwood. ~974k shared health before the announced 16 December nerf (new numbers not published yet). 2 tanks, 3 healers, 5 DPS. Kills took 3:38–5:26, usually about 4:20. Physical damage on the tanks, Shadow damage on the raid. First kills on 15 December.</p>
+<h2>Abilities</h2>
+<p>Numbers are from the first kills, before the 16 December nerf.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ravish</td>
+<td>2 s cast, 9,200–10,200 Physical on the tank, about every 13 s per boss</td>
+<td>One tank per boss, defensives early. A non-tank hit by it dies</td>
+</tr>
+<tr>
+<td>Passion Nova</td>
+<td>2 s cast, ~2,500 Shadow to everyone within 30 yd of that boss, about every 20 s per boss. About a fifth to a third of all damage taken</td>
+<td>Keep the bosses 30+ yd apart so the raid only takes the nova from the boss it stands at</td>
+</tr>
+<tr>
+<td>Out With a Bang</td>
+<td>From 0:10, then every 30 s, one player per boss. Explodes after 6 s for ~2,800 Shadow within 15 yd and leaves a pool</td>
+<td>Carry it to the edge of the room within 6 s</td>
+</tr>
+<tr>
+<td>Wicked Discharge</td>
+<td>The pool from Out With a Bang: ~860 Shadow per second</td>
+<td>Step out at once. Pools sat on players for a quarter of the fight in early wipes</td>
+</tr>
+<tr>
+<td>Primal Attraction</td>
+<td>From 0:20, then every 40 s, one player per boss. The player farthest from that boss is charmed, walks toward it and attacks the raid on the way. It breaks when the player drops to half health</td>
+<td>Park a chosen player farthest from each boss. Root, stun, slow or fear them; bring them to half health</td>
+</tr>
+<tr>
+<td>Heartbreak</td>
+<td>Kills a charmed player who reaches the bosses (reported as within 15 yd)</td>
+<td>Stop charmed players before they arrive</td>
+</tr>
+<tr>
+<td>Subjects / Love Crazed</td>
+<td>Each charmed player who arrives makes that boss stronger; at 7 the boss enrages</td>
+<td>Not seen in any kill. Stop every charm and it never happens</td>
+</tr>
+<tr>
+<td>Eternal Bondage</td>
+<td>Shared health</td>
+<td>Hit either boss</td>
+</tr>
+<tr>
+<td>Mind Flay, Hemorrhage</td>
+<td>Show up in logs as small damage</td>
+<td>Normal healing</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Positioning</h2>
+<ul>
+<li>Tank the two bosses apart, more than 30 yd, at the back of the room so Out With a Bang carriers only walk a few steps to the edge.</li>
+<li>Move the bosses forward as the floor fills with pools.</li>
+<li>The raid stands at the boss it is killing; since health is shared, it doesn’t matter which. Eternal put four fifths of its damage on Ravus, Drive four fifths on Darlissa, and Welcome Forever split it evenly without losing anyone.</li>
+<li>Primal Attraction picks the player farthest from each boss. Put one chosen player (a third healer or a Warlock) farthest away from each boss so you know who gets charmed. Every new pool changes who is farthest, so recheck after each one.</li>
+</ul>
+<h2>Tanks (two, one per boss)</h2>
+<ul>
+<li>Pick up one boss each and keep them more than 30 yd apart.</li>
+<li>Ravish lands about every 13 s for up to ~10,200. Use cooldowns early rather than late: Shield Wall, Stoneshield Potion, Last Stand.</li>
+<li>A missed taunt lets Ravish land on someone else and kill them. If a tank dies, the next Ravish kills the next player in line: call an external or a brez at once.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Three healers make the fight much easier; one guild added a third healer and killed it on the next pull.</li>
+<li>One healer on each tank, pre-healing before every Ravish.</li>
+<li>Raid healing for Passion Nova and Out With a Bang; both are Shadow.</li>
+<li>Top up charmed players right after the charm breaks at half health.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Damage on whichever boss your group stands at.</li>
+<li>Stop charmed players: Hamstring, Kidney Shot, Hammer of Justice, Gouge.</li>
+<li>With Out With a Bang on you, run out to the edge within 6 s.</li>
+<li>No damage-over-time effects on a charmed player: they keep ticking after the charm breaks.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Damage on the same boss as the raid.</li>
+<li>Stop charmed players and keep them 15+ yd from the bosses: Frost Nova, Polymorph, Frost Trap, Wing Clip, Earthbind Totem, Fear.</li>
+<li>Out With a Bang: same as melee, carry it out within 6 s.</li>
+<li>Shamans: Earthbind Totem in the path between the far player and the boss slows every charmed walker for free.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Call Out With a Bang (0:10, then every 30 s) and Primal Attraction (0:20, then every 40 s).</li>
+<li>Assign who stands farthest from each boss, and who roots or stuns each charmed player.</li>
+<li>Shadow resistance: Prayer of Shadow Protection, Shadow Resistance Aura, Greater Shadow Protection Potion.</li>
+<li>Greater Stoneshield Potions and Flask of the Titans for the tanks.</li>
+</ul>
+<h2>What the logs show</h2>
+<ul>
+<li>Wipes came from three things: a tank dying to Ravish (five deaths in two wipes for one guild), Heartbreak on charmed players (nine deaths across four wipes), and players standing in Wicked Discharge pools.</li>
+<li>Clean kills had no deaths. Drive’s 3:38 is the fastest logged kill, on their third pull.</li>
+<li>The enrage at 7 charmed players has never been seen.</li>
+</ul>
+<h2>Still unknown</h2>
+<ul>
+<li>Health and damage after the 16 December nerf.</li>
+<li>Heartbreak’s exact range (“near the bosses”, reported as 15 yd).</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa" target="_blank" rel="noopener">Umbral Market: Ravus and Darlissa</a> (kill logs, timers, numbers)</li>
+<li><a href="https://timesaver.gg/guides/wow-forever/barrow-deeps" target="_blank" rel="noopener">Timesaver: Barrow Deeps</a> (damage breakdown of the first kill)</li>
+<li><a href="https://www.icy-veins.com/wow-forever/ravus-and-darlissa-boss-guide" target="_blank" rel="noopener">Icy Veins: Ravus and Darlissa</a> (ability list)</li>
+<li><a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302" target="_blank" rel="noopener">Blizzard: Additional raid adjustments, 16 December</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

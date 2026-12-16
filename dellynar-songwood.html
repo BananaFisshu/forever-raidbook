@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps – Del’lynar Songwood</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+main img{display:block;width:100%;max-width:680px;height:auto;margin:14px 0;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html" class="active">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a><a href="onyxia.html">Onyxia's Lair</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="barrow-deeps.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a><a href="ravus-and-darlissa.html">Ravus and Darlissa</a><a href="dellynar-songwood.html" class="active">Del'lynar Songwood</a><a href="sonya-darkhallow.html">Sonya Darkhallow</a><a href="umbrinoth.html">Umbrinoth (hidden)</a></nav></div>
+</header>
+<main>
+<h1>Barrow Deeps – Del’lynar Songwood</h1>
+<p class="meta">Updated Dec 16, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Soak every Arcane Orb:</strong> 3–4 players stand in its path between him and the tank. An orb nobody soaks wipes the raid.</li>
+<li><strong>Two soak groups take turns.</strong> Soakers get Arcane Vulnerability (+500% orb damage for 30 s), so never soak two orbs in a row.</li>
+<li><strong>Stay 8 yd from his four images</strong> and don’t attack them; they’re immune.</li>
+<li><strong>Runic Tempest:</strong> stand 5 yd from everyone for 12 s.</li>
+<li><strong>Inexorable Advance (about once a minute):</strong> he teleports across the room and blasts 10 yd around himself and every image. Run to the opposite wall, then step out of the pools.</li>
+<li><strong>Below 10%: Time Stop</strong> stuns everyone for 12 s. Top the raid first; you win when the stun ends.</li>
+<li><strong>Bring:</strong> Arcane resistance, Greater Arcane Protection Potions, Flask of Chromatic Resistance as an option.</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>A single Arcane caster with four Arcane Images, in the Vord’anaar Prison behind the Brooch door. You can fight him before or after Ravus and Darlissa. ~833k health before the announced 16 December nerf (new numbers not published yet). 1 tank (a second is optional), 2–3 healers. Kills took 3:00–4:06. All damage is Arcane. The fight is about the orb: in the first kill it was nearly two thirds of all damage taken.</p>
+<h2>Abilities</h2>
+<p>Numbers are from the first kills, before the 16 December nerf.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arcane Orb</td>
+<td>3.5 s cast, from 0:20, then about every 30 s (about eight per kill). The orb flies to his current target with 4 charges. Each player it touches takes ~760–800 Arcane and uses a charge (one always stays). When it reaches the target it erupts on the whole raid once per charge left</td>
+<td>3–4 players stand in its path every time. Unsoaked orbs did 7,100–10,300 to every player and wiped the raid</td>
+</tr>
+<tr>
+<td>Arcane Vulnerability</td>
+<td>On every soaker and on the tank the orb ends on: +500% damage from the orb for 30 s</td>
+<td>Two soak groups alternate. Never soak with the debuff</td>
+</tr>
+<tr>
+<td>Arcane Images / Astral Presence</td>
+<td>Four images that can’t be damaged</td>
+<td>Don’t attack them</td>
+</tr>
+<tr>
+<td>Arcane Cascade</td>
+<td>Each image channels for 24 s: ~1,200–1,300 Arcane every 2 s to everyone within 8 yd. Runs almost all fight</td>
+<td>Stay 8 yd from every image</td>
+</tr>
+<tr>
+<td>Inexorable Advance</td>
+<td>About once a minute. Images flank him and he teleports across the room: ~2,750–2,900 Arcane to everyone within 10 yd of him or any image</td>
+<td>Wait near the middle, run to the wall opposite where he lands, regroup when the images blink back</td>
+</tr>
+<tr>
+<td>Overflowing Mana</td>
+<td>Pools left by Inexorable Advance for 6 s: ~610–640 Arcane every 0.5 s</td>
+<td>Step out at once</td>
+</tr>
+<tr>
+<td>Runic Tempest</td>
+<td>About once a minute, a rune on one player: ~610–640 Arcane every second to everyone within 5 yd for 12 s</td>
+<td>The carrier stands alone. A carrier who stayed in the raid caused five wipes in a row for one guild</td>
+</tr>
+<tr>
+<td>Time Stop</td>
+<td>Below 10% health: stuns the whole raid for 12 s, healers too. Came at 3:07–3:54 in the kills</td>
+<td>Top everyone before 10%; the fight ends as the stun ends</td>
+</tr>
+<tr>
+<td>Open Portal</td>
+<td>5 s cast right after Time Stop</td>
+<td>Nothing has come through in any kill</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Positioning</h2>
+<ul>
+<li>Hold him in one spot. The tank and melee stand at max melee range.</li>
+<li>The raid spreads in a loose half circle behind the orb’s path, everyone 8 yd from the images.</li>
+<li>Both soak groups stand ready on the orb’s line between him and the tank and swap after each orb.</li>
+<li>Before each teleport, gather near the middle: he can pick any wall. Run to the opposite side, then come back to the middle.</li>
+</ul>
+<h2>Tank</h2>
+<ul>
+<li>One tank is enough. He stays where you hold him, and the orb flies to his current target, which is you.</li>
+<li>Orbs come in pairs with a pause; take one heavy hit per pair (about 7,000 with the vulnerability) and cover it with a cooldown.</li>
+<li>With two tanks: trade him after every orb, each with its own soak group. Taunt the moment the orb picks the other tank, and stay out of its path.</li>
+<li>Leave the 10 yd circles around him and every image when he teleports.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>The orb is the main damage: ~760–800 on each soaker plus the eruption on everyone.</li>
+<li>Next spikes: Inexorable Advance (~2,800 within 10 yd) and the mana pools.</li>
+<li>Shield or HoT the next soak group before each orb.</li>
+<li>Top the whole raid as he nears 10%; Time Stop stuns you for 12 s.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Max melee range, outside 8 yd of every image.</li>
+<li>Join your soak group when it’s your turn; step out of the orb’s path when it isn’t.</li>
+<li>On the teleport, run with the raid to the opposite wall.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Loose half circle, 8 yd from images, 5 yd apart so a Runic Tempest carrier is never next to anyone.</li>
+<li>Most of the soak spots go to ranged; know your group and never soak with Arcane Vulnerability.</li>
+<li>With Runic Tempest on you, walk away from everyone for 12 s.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Before the pull: two soak groups of 3–4 each, with a backup for anyone who dies.</li>
+<li>Call each orb and which group soaks it; call the teleport and the wall.</li>
+<li>Call “top up” as he nears 10% for Time Stop.</li>
+<li>Arcane resistance: Greater Arcane Protection Potion, Flask of Chromatic Resistance. There’s no Arcane resistance aura or totem in Classic.</li>
+</ul>
+<h2>What the logs show</h2>
+<ul>
+<li>Early wipes: nobody soaked the orb, and the eruption killed everyone except the tanks at 0:25 and 0:45. One guild lost the raid to orbs five times.</li>
+<li>Most other deaths: standing near images or teleport blasts.</li>
+<li>Clean kills had zero or one death; the one death was a Runic Tempest carrier.</li>
+<li>Fastest kill: 3:00.</li>
+</ul>
+<h2>Still unknown</h2>
+<ul>
+<li>Health and damage after the 16 December nerf.</li>
+<li>What the portal after Time Stop is meant to summon.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood" target="_blank" rel="noopener">Umbral Market: Del’lynar Songwood</a> (kill logs, timers, numbers)</li>
+<li><a href="https://timesaver.gg/guides/wow-forever/barrow-deeps" target="_blank" rel="noopener">Timesaver: Barrow Deeps</a> (damage breakdown of the first kill)</li>
+<li><a href="https://www.icy-veins.com/wow-forever/dellynar-songwood-boss-guide" target="_blank" rel="noopener">Icy Veins: Del’lynar Songwood</a> (ability text)</li>
+<li><a href="https://wowforeverprogress.com/en/raids/barrow-deeps/dellynar-songwood" target="_blank" rel="noopener">WoW Forever Progress: Del’lynar Songwood</a> (kills and pull counts)</li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

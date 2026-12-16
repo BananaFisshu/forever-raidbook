@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps – Umbrinoth (hidden boss)</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+main img{display:block;width:100%;max-width:680px;height:auto;margin:14px 0;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html" class="active">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a><a href="onyxia.html">Onyxia's Lair</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="barrow-deeps.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a><a href="ravus-and-darlissa.html">Ravus and Darlissa</a><a href="dellynar-songwood.html">Del'lynar Songwood</a><a href="sonya-darkhallow.html">Sonya Darkhallow</a><a href="umbrinoth.html" class="active">Umbrinoth (hidden)</a></nav></div>
+</header>
+<main>
+<h1>Barrow Deeps – Umbrinoth (hidden boss)</h1>
+<p class="meta">Updated Dec 16, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>How to summon him:</strong> kill Sonya Darkhallow, cast a resurrection spell on her corpse, talk to her, and follow the passage she opens.</li>
+<li><strong>Optional and hard:</strong> not in the achievement or the Legacy Point, and Blizzard is leaving him out of the 16 December nerfs on purpose.</li>
+<li><strong>Long fight:</strong> ~2.25M health, berserk at about 8:30.</li>
+<li><strong>Infernal Slash</strong> (~8,400 Fire split among everyone in front): the raid stacks on one marker in front of him so the slice is small.</li>
+<li><strong>Mark of Doom:</strong> move 3+ yd from everyone, then get dispelled before 10 s. If it isn’t dispelled you die; if it’s dispelled next to someone, the burst kills them.</li>
+<li><strong>Mark of Chaos:</strong> walk away from the raid; an Infernal spawns where the mark ends.</li>
+<li><strong>Kill Fel Imps before they reach the stack;</strong> step out of Rain of Chaos.</li>
+<li><strong>Bring:</strong> Fire resistance, Greater Fire Protection Potions, Goblin Sapper Charges and dynamite.</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>A pit lord, the hidden ninth boss of Barrow Deeps, found on 15 December. ~2.25M health. ice bear (US) killed him first on 15 December on their 16th pull, in a little over eight minutes; Blizzard changed the fight twice during their attempts. A first try reached Berserk at 8:34 with him still at 23%. Mostly Fire damage, plus Shadow from Mark of Doom. A kill gives ~770 Watchers reputation.</p>
+<h2>How to summon him</h2>
+<ol>
+<li>Open the Vord’anaar Prison with the Brooch of the Wardens and kill Ravus and Darlissa, Del’lynar Songwood and Sonya Darkhallow.</li>
+<li>After Sonya dies, a healer casts a resurrection spell on her corpse: Ancestral Spirit, Resurrection or Redemption.</li>
+<li>Talk to the revived Sonya. She opens a hidden, green-lit passage.</li>
+<li>Follow the passage to Umbrinoth.</li>
+</ol>
+<p>He isn’t in Conqueror of the Deeps and doesn’t count toward the Legacy Point, so skipping him costs nothing but his loot. He’s tied to a quest, The Darkened Glaive: the files ask you to kill him while carrying an aura called Pit Lord Siphoned. Nobody has found where that quest chain starts yet.</p>
+<h2>Abilities</h2>
+<p>Numbers are from the first kill logs. Blizzard isn’t nerfing him.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infernal Slash</td>
+<td>Instant frontal attack: ~8,400 Fire split among everyone in front of him. Everyone hit takes 50% more from the next Slash for 20 s</td>
+<td>The tank holds him facing one way; the raid stacks on a marker in front to split it</td>
+</tr>
+<tr>
+<td>Marks of the Legion</td>
+<td>Two players at once: one gets Mark of Doom, one gets Mark of Chaos. Each lasts 10 s or until dispelled</td>
+<td>Both marked players leave the stack at once</td>
+</tr>
+<tr>
+<td>Mark of Doom</td>
+<td>Not dispelled within 10 s: the player dies. Dispelled: bursts for ~17,800–19,700 Shadow on everyone within 3 yd</td>
+<td>Move 3+ yd from everyone, then dispel. Dispelling too early in the stack wipes the raid</td>
+</tr>
+<tr>
+<td>Mark of Chaos</td>
+<td>A Legion Flame appears under the player every second for 10 s; when it ends an Infernal spawns there</td>
+<td>Walk away from the raid and drop the Infernal at the edge</td>
+</tr>
+<tr>
+<td>Infernal: Hellfire</td>
+<td>~1,700 Fire every 3 s to everyone within 10 yd</td>
+<td>Keep infernals away from the stack</td>
+</tr>
+<tr>
+<td>Rain of Chaos</td>
+<td>0.5 s cast: an area that deals ~420 Fire every 0.5 s for 6 s (5,000+ if you stay)</td>
+<td>Step out at once</td>
+</tr>
+<tr>
+<td>Nether Tear</td>
+<td>3 s cast: a Nether Portal opens nearby for 15 s and keeps sending Fel Imps</td>
+<td>Ranged kill imps as they come</td>
+</tr>
+<tr>
+<td>Fel Imps</td>
+<td>Fel Blast ~235 Fire on their target. Each Phase Blink sets off Phase Explosion: ~2,500–2,800 Fire to everyone within 10 yd</td>
+<td>Kill them before they reach the stack</td>
+</tr>
+<tr>
+<td>Late adds</td>
+<td>Late in the fight Felhunters and an Enraged Felguard (can stun) join the imps</td>
+<td>ice bear ignored them and burned the boss with sappers and dynamite</td>
+</tr>
+<tr>
+<td>Berserk</td>
+<td>About 8:30</td>
+<td>Save cooldowns and engineering for the end</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Positioning</h2>
+<ul>
+<li>Tank him in place, facing the raid’s marker.</li>
+<li>The raid stacks on one marker in front of him: the more people in front, the smaller each share of Infernal Slash.</li>
+<li>Marked players step 3+ yd out to the side (Doom) or walk to the edge (Chaos), then come back.</li>
+<li>Rain of Chaos and infernals push the stack; move the marker as a group, not one by one.</li>
+</ul>
+<h2>Tank</h2>
+<ul>
+<li>Hold him still and facing the stack; the whole raid shares Slash with you.</li>
+<li>Don’t turn him while the raid is moving, or Slash hits only a few players.</li>
+<li>Pick up the Enraged Felguard only if your raid leader calls for it.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Dispel Mark of Doom only when the player is 3+ yd from everyone, and always before 10 s. Agree who dispels so two healers don’t waste a dispel on the same mark.</li>
+<li>Heavy raid healing after every Slash: the 50% debuff means back-to-back Slashes hurt more.</li>
+<li>Shamans: Fire Resistance Totem in the stack.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Stand in the stack in front, not behind him; you help share Slash.</li>
+<li>Step out of Rain of Chaos and away from infernals.</li>
+<li>Sappers and dynamite on the boss in the last part of the fight.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Kill Fel Imps before they blink into the stack.</li>
+<li>With Mark of Doom: step 3+ yd out and wait for the dispel. With Mark of Chaos: walk to the edge.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Assign one dispeller per Mark of Doom, with a backup.</li>
+<li>Assign imp killers.</li>
+<li>Fire resistance: Fire Resistance Totem or Aura, Greater Fire Protection Potion.</li>
+<li>Goblin Sapper Charges and dynamite for the burn; Flask of the Titans for the tank.</li>
+</ul>
+<h2>Still unknown</h2>
+<ul>
+<li>Exact timers for each ability.</li>
+<li>The Darkened Glaive quest: where it starts and whether it changes the fight.</li>
+<li>Whether the 16 December changes touch him at all (Blizzard says no).</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.hotspawn.com/world-of-warcraft/news/barrow-deeps-secret-boss-umbrinoth-wow-forever" target="_blank" rel="noopener">Hotspawn: How to unlock Umbrinoth</a> (summon, ability numbers, tactics)</li>
+<li><a href="https://umbralmarket.com/forever/guides/barrow-deeps/umbrinoth" target="_blank" rel="noopener">Umbral Market: Umbrinoth</a> (health, first kill, quest)</li>
+<li><a href="https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247" target="_blank" rel="noopener">Wowhead: Hidden ninth boss discovered</a></li>
+<li><a href="https://www.icy-veins.com/wow-forever/umbrinoth-boss-guide" target="_blank" rel="noopener">Icy Veins: Umbrinoth</a> (ability text)</li>
+<li><a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302" target="_blank" rel="noopener">Blizzard: Additional raid adjustments, 16 December</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

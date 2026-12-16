@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps – Sonya Darkhallow</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+main img{display:block;width:100%;max-width:680px;height:auto;margin:14px 0;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html" class="active">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a><a href="onyxia.html">Onyxia's Lair</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="barrow-deeps.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a><a href="ravus-and-darlissa.html">Ravus and Darlissa</a><a href="dellynar-songwood.html">Del'lynar Songwood</a><a href="sonya-darkhallow.html" class="active">Sonya Darkhallow</a><a href="umbrinoth.html">Umbrinoth (hidden)</a></nav></div>
+</header>
+<main>
+<h1>Barrow Deeps – Sonya Darkhallow</h1>
+<p class="meta">Updated Dec 16, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Two phases:</strong> Sonya alone down to ~20%, then the <strong>Avatar of Vengeance</strong> appears. While it lives Sonya takes 99% less damage and spirits fire more and more Shadow Spheres.</li>
+<li><strong>Kill the Avatar within about a minute</strong> or the spheres wipe you. Every logged wipe ended at 19–23%.</li>
+<li><strong>Save everything for the Avatar</strong> (~286k health): cooldowns, Goblin Sapper Charges, potions.</li>
+<li><strong>Tanks:</strong> Shadow Strike slows the tank and strips 95% of their armor; trade when it falls off. The second tank picks up the Avatar.</li>
+<li><strong>Enveloping Shadows</strong> (every 60–80 s): Shadow damage on everyone every second, and she ambushes with knife volleys that knock back and leave pools. Stack tight, bait volleys to the wall, step out of pools.</li>
+<li><strong>Mark of the Raven</strong> beam (from ~1:15): break line of sight. Don’t stand next to someone rooted by Trap of Night.</li>
+<li><strong>Bring:</strong> Shadow resistance and Greater Shadow Protection Potions.</li>
+<li><strong>After the kill: resurrect her</strong> to reach the hidden boss, Umbrinoth.</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>“The Fallen Warden”, last boss of the eight in the achievement, in the Vord’anaar Prison. Total health not published; the Avatar has ~286k. 2 tanks, 2–3 healers (two healers carried the first logged kill). Kills took 5:01–6:15. Almost all damage is Shadow; Fan of Knives is Physical. First kill on 15 December. Numbers are from the first kills, before the announced 16 December nerf.</p>
+<h2>Fight structure</h2>
+<ol>
+<li><strong>Phase 1 (0:00 to ~3:20):</strong> Sonya alone. Tank hits, knockbacks, Fan of Knives, Enveloping Shadows, and Mark of the Raven beams from two Guardian Effigies.</li>
+<li><strong>~20% health (~3:20):</strong> the Avatar of Vengeance appears. Sonya is stunned for 5 s, then takes 99% less damage while it lives.</li>
+<li><strong>Phase 2:</strong> Spirits of Vengeance fire Shadow Spheres at the nearest players: 2 every 5 s at first, 19 at a time by the end of the minute. Kill the Avatar.</li>
+<li><strong>Assimilate:</strong> when the Avatar dies, Sonya absorbs it, her damage reduction ends and the spheres stop. The last 20% took 41 s in the first logged kill.</li>
+</ol>
+<h2>Abilities</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shadow Strike</td>
+<td>0.5 s cast on the tank every 20–25 s: ~1,700 Shadow, then ~1,100 every 2 s. Debuff: 25% slow and 95% armor loss</td>
+<td>Tanks trade when it falls off</td>
+</tr>
+<tr>
+<td>Forceful Kick</td>
+<td>Comes with each Shadow Strike; knocks the tank back</td>
+<td>Keep the tank’s back away from pools</td>
+</tr>
+<tr>
+<td>Blink + Fan of Knives</td>
+<td>About every 70 s she blinks, then knives hit everyone nearby for ~2,600–2,750 Physical, then ~1,350–1,500 every 3 s for 15 s. About 15% of all damage</td>
+<td>Healers top up after each one</td>
+</tr>
+<tr>
+<td>Enveloping Shadows / Deepening Shadows</td>
+<td>3 s cast every 60–80 s: ~280–290 Shadow per second on everyone, about a third of all damage. During it she ambushes three times</td>
+<td>Stack tight on the outer ring; when she jumps in, move forward together and stop</td>
+</tr>
+<tr>
+<td>Shadow Barrage</td>
+<td>Her ambush: ~2,900–3,050 Shadow per knife volley, knockback, leaves a pool</td>
+<td>Bait it toward the wall so pools land at the edge</td>
+</tr>
+<tr>
+<td>Shadow Pool</td>
+<td>~470 Shadow per second</td>
+<td>Step out</td>
+</tr>
+<tr>
+<td>Mark of the Raven</td>
+<td>From ~1:15, every 25–35 s: a beam from a Guardian Effigy follows a player for 15 s</td>
+<td>Break line of sight</td>
+</tr>
+<tr>
+<td>Trap of Night</td>
+<td>Roots the target and nearby players for 6 s; fresh traps are hard to see</td>
+<td>Don’t stack on a rooted player</td>
+</tr>
+<tr>
+<td>Avatar of Vengeance</td>
+<td>At ~20%: ~286k health. Sonya takes 99% less damage until it dies</td>
+<td>Second tank takes it beside Sonya; everyone burns it</td>
+</tr>
+<tr>
+<td>Shadow Sphere</td>
+<td>From the Spirits of Vengeance in phase 2: ~730–770 Shadow each on the nearest player, more and more often</td>
+<td>Kill the Avatar inside a minute; heal through it</td>
+</tr>
+<tr>
+<td>Shadowstep, Shadow Wave</td>
+<td>In the game files</td>
+<td>Not cast in any logged kill</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Positioning</h2>
+<ul>
+<li>Tank Sonya away from the walls.</li>
+<li>Raid loosely around her; bait ambushes toward the wall so the pools land at the edge.</li>
+<li>For Enveloping Shadows, stack tight on the outer ring. When she jumps in, move forward together and stop.</li>
+<li>In phase 2 the second tank holds the Avatar beside Sonya, and melee stay grouped on it.</li>
+<li>Resurrecting inside her room often fails between pulls: run out to rebuff and drink.</li>
+</ul>
+<h2>Tanks (two)</h2>
+<ul>
+<li>One tank holds Sonya. Trade when Shadow Strike falls off: with 95% less armor you can’t keep her.</li>
+<li>Forceful Kick knocks you back; stand so you don’t land in a pool.</li>
+<li>At ~20% the second tank picks up the Avatar. Keep trading Sonya and the Avatar when Shadow Strike drops.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Top up after each Fan of Knives and during Enveloping Shadows; those two are the big raid damage.</li>
+<li>Spot-heal knife volley targets and anyone stuck in Trap of Night.</li>
+<li>Save mana and cooldowns for the last minute: spheres hit harder and harder until the Avatar dies.</li>
+<li>Paladins: Concentration Aura helps against sphere pushback.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Stay grouped. In phase 2 everyone moves to the Avatar and takes the spheres together.</li>
+<li>Pop cooldowns and Goblin Sapper Charges on the Avatar.</li>
+<li>Step out of pools after every volley.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Break line of sight on Mark of the Raven.</li>
+<li>Don’t stand next to a player rooted by Trap of Night.</li>
+<li>Save cooldowns for the Avatar.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Call the Avatar at ~20% (around 3:20) and the ambush positions before each Enveloping Shadows.</li>
+<li>Shadow resistance: Prayer of Shadow Protection, Shadow Resistance Aura, Greater Shadow Protection Potion.</li>
+<li>Goblin Sapper Charges for the Avatar burst.</li>
+<li>Plan who resurrects her after the kill (any resurrection spell), so you can go on to Umbrinoth.</li>
+</ul>
+<h2>What the logs show</h2>
+<ul>
+<li>48 wipes before the first logged kill, all ending at 19–23%: the Avatar didn’t die fast enough. Raids died 13–66 s after it appeared.</li>
+<li>Early wipes came from the first Enveloping Shadows (0:40–1:20): the Shadow ticks plus knife volleys.</li>
+<li>Clean kills had no deaths: who (US) 5:01, EL Forever (EU) 6:15 on their second pull.</li>
+</ul>
+<h2>After the kill: Umbrinoth</h2>
+<p>Resurrect Sonya’s corpse with any resurrection spell (Ancestral Spirit, Resurrection, Redemption), talk to her, and follow the green-lit passage she opens to Umbrinoth, the hidden ninth boss. See the <a href="umbrinoth.html">Umbrinoth doc</a>.</p>
+<h2>Still unknown</h2>
+<ul>
+<li>Her total health, and what the 16 December nerf changes.</li>
+<li>Whether Shadowstep and Shadow Wave ever get used.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow" target="_blank" rel="noopener">Umbral Market: Sonya Darkhallow</a> (kill logs, phases, numbers)</li>
+<li><a href="https://www.icy-veins.com/wow-forever/sonya-darkhallow-boss-guide" target="_blank" rel="noopener">Icy Veins: Sonya Darkhallow</a> (ability text)</li>
+<li><a href="https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247" target="_blank" rel="noopener">Wowhead: Hidden ninth boss discovered</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>
