@@ -62,21 +62,28 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <p class="meta">Updated Dec 12, 2026</p>
 <section class="tldr"><h2>TL;DR</h2>
 <ul>
-<li><strong>Constant raid damage (Rootbound Agony):</strong> a healing fight; the first kill used six healers.</li>
-<li><strong>Tanks swap every two Breath of Decay stacks;</strong> breath points away from the raid.</li>
-<li><strong>Brambles (5 players, ~once a minute):</strong> kill all five fast. A bramble that finishes kills its player; focus the one closest to finishing. Since 16 Dec they hit harder and can’t be stunned.</li>
-<li><strong>Spread alone or in pairs ~15 yd apart</strong> for Emerald Lightning; never stand between groups.</li>
-<li><strong>Unstable Dream:</strong> free mana and haste for 30 s, but +15% damage taken.</li>
-<li><strong>Dreamless Waking = burn window:</strong> he's stunned 10 s and takes double damage. Bloodlust and every cooldown.</li>
+<li><strong>He never moves, and the fight ends when he reaches 10%.</strong> Rootbound Agony hits everyone for ~140 every 2 s, all fight.</li>
+<li><strong>Two tanks south of him, ~25 yd from his middle</strong> (his hitbox is huge). Taunt-swap on every Breath of Decay; nobody else in front.</li>
+<li><strong>Everyone else, healers too, stacks in one group on his east side ~20 yd out.</strong> Only one or two ranged stand far out, alone, to take Emerald Lightning.</li>
+<li><strong>Crushing Brambles (0:30, then every 51 s):</strong> 5 players rooted, tanks too. Everyone breaks them fast; ranged break a far-out player’s at once. They can’t be stunned since 16 Dec.</li>
+<li><strong>Unstable Dream (~0:51):</strong> 30 s of 15% haste and huge mana regen, but 15% more damage taken. Healers refill mana.</li>
+<li><strong>Dreamless Waking (~1:26):</strong> stunned 10 s, double damage. Every cooldown and potion here.</li>
 </ul>
 <p>Read the rest for numbers and role details.</p></section>
 
-<p><strong>16 Dec nerfs:</strong> health −20%, melee −25%; Rootbound Agony and Emerald Lightning −40%; Crushing Brambles −30% health; the notes say −10% damage, but logs show it went UP 35% (~1,624 Nature per tick every 1.5 s, was ~1,203), and it can’t be resisted, but can’t be stunned any more; Crushing Embrace now a 25 s cast (was 20). Numbers below are from before this nerf. Second Rootspire boss. 2 tanks, about 5–6 minutes for a raid that knows it (first kill 4:36). About 3.3 million health; the encounter ends at 10%, he isn't killed. All Nature damage. Only the general 25% melee cut applied on 10 December. No enrage.</p>
+<p><strong>Rewritten 21 December</strong> from the <a href="https://wowfguides.com/hyjal-summit/nythus/" target="_blank" rel="noopener">WoWF Guides walkthrough</a> (made after the 16 December nerfs), checked against our earlier research and the logs. Second Rootspire boss. 2 tanks, about 5 minutes. About 2.6M health after the 16 Dec nerf (was 3.3M); the encounter ends at 10%. All Nature damage, no enrage.</p>
+<h2>Positions</h2>
+<ul>
+<li>Two tanks south of him, ~25 yd from his middle. On every swap the tanks trade places, so the Breath always points south, away from the raid.</li>
+<li>Everyone else, healers too, in one group at his east side, ~20 yd out: melee in front, healers and ranged right behind them.</li>
+<li>One or two ranged far out on their own, at least 13 yd from anyone.</li>
+</ul>
 <h2>Abilities</h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th>Ability</th>
+<th>When</th>
 <th>What it does</th>
 <th>Answer</th>
 </tr>
@@ -84,74 +91,88 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <tbody>
 <tr>
 <td>Rootbound Agony</td>
-<td>244–256 Nature to everyone every 2 s, all fight; about half of all damage taken</td>
-<td>HoTs, mana planning, Nature resistance</td>
-</tr>
-<tr>
-<td>Breath of Decay</td>
-<td>3 s cast ~every 20 s, 3,749 Nature in front (40 yd) and +60% Nature damage taken for 30 s</td>
-<td>Face away; swap every two stacks</td>
-</tr>
-<tr>
-<td>Crushing Embrace</td>
-<td>~once a minute, 5 players stunned in Crushing Brambles (~25k HP each before 16 Dec, ~17.5k after), Nature every 1.5 s; a finished bramble kills its player</td>
-<td>Kill all five fast; they can’t be stunned since 16 Dec</td>
+<td>All fight</td>
+<td>~140 on everyone every 2 s</td>
+<td>Steady raid healing</td>
 </tr>
 <tr>
 <td>Emerald Lightning</td>
-<td>2 s cast, chains to up to 20 players, harder each jump</td>
-<td>Spread alone or in pairs ~15 yd apart</td>
+<td>About every 16 s</td>
+<td>2 s cast on one of the farthest players; chains to anyone within 12 yd (3–5 through a group), ~1,500 each</td>
+<td>Far-out ranged 13 yd from anyone: only they get it. Keep them healed</td>
 </tr>
 <tr>
-<td>Unstable Dream (raid)</td>
-<td>30 s: +1,000% mana regen, +15% haste, +15% damage taken</td>
-<td>Heal and DPS hard</td>
+<td>Breath of Decay</td>
+<td>Every 18 s, on the tank</td>
+<td>3 s cast: ~3,700 Nature on the tank, then 60% more Nature damage taken for 30 s</td>
+<td>Taunt-swap on every Breath and trade places; nobody else in front</td>
 </tr>
 <tr>
-<td>Unstable Dream (boss)</td>
-<td>5 s channel, first at ~40–60 s; his mana regen stops for 30 s</td>
-<td>Use the window</td>
+<td>Crushing Brambles</td>
+<td>0:30, then every 51 s</td>
+<td>Roots 5 random players (tanks too): ~1,600 every 1.5 s. After 25 s Crushing Embrace kills them. Since 16 Dec: −30% health, can’t be stunned, and logs show the damage went up 35%</td>
+<td>Everyone swaps and breaks them fast; ranged break a far-out player’s at once</td>
+</tr>
+<tr>
+<td>Unstable Dream</td>
+<td>~0:51, once</td>
+<td>5 s cast, then 30 s for everyone: +15% haste, +1,000% mana regen, +15% damage taken</td>
+<td>Healers refill mana</td>
 </tr>
 <tr>
 <td>Dreamless Waking</td>
-<td>First at ~1:20: stunned 10 s, takes 100% more damage</td>
-<td>Bloodlust, cooldowns, potions</td>
+<td>~1:26, once</td>
+<td>He's stunned 10 s and takes double damage</td>
+<td>Every cooldown and potion</td>
+</tr>
+<tr>
+<td>After that</td>
+<td>To 10%</td>
+<td>Breath, Lightning and Brambles</td>
+<td>Same as before</td>
 </tr>
 </tbody>
 </table></div>
 <h2>Tanks</h2>
 <ul>
-<li>Hold him to the side, breath pointed away from the raid.</li>
-<li>Swap every two Breath of Decay stacks; the free tank stays close to taunt.</li>
+<li>South of him, ~25 yd from his middle. Taunt-swap on every Breath and trade places.</li>
+<li>You can be rooted by Brambles too: the raid breaks yours first if a Breath is coming.</li>
 </ul>
 <h2>Healers</h2>
 <ul>
-<li>Top everyone before Emerald Lightning; low players die to later jumps.</li>
-<li>Spend freely during Unstable Dream (mana is near free).</li>
-<li>Save cooldowns for bramble waves.</li>
+<li>Stack with the group on his east side. Steady raid healing for Rootbound Agony.</li>
+<li>Keep the far-out Lightning players healed.</li>
+<li>Refill mana during Unstable Dream.</li>
 </ul>
 <h2>Melee</h2>
 <ul>
-<li>Stay in your spread group; don't run between two groups during Emerald Lightning.</li>
-<li>Switch to brambles the moment they appear; focus the one closest to finishing (no stuns since 16 Dec).</li>
+<li>Front row of the east group. Swap to the brambles the moment they appear, all of them, then back.</li>
 </ul>
 <h2>Ranged</h2>
 <ul>
-<li>Spread alone or in pairs ~15 yd apart.</li>
-<li>Brambles first, all five at once.</li>
-<li>Everything on the boss in Dreamless Waking.</li>
+<li>In the east group, except the one or two assigned far out, 13 yd from anyone.</li>
+<li>Break a far-out player’s bramble at once.</li>
 </ul>
 <h2>Raid leader and consumables</h2>
 <ul>
-<li>Plan for 5–6 healers.</li>
-<li>Bloodlust for Dreamless Waking.</li>
-<li>Nature Resistance Totem, Aspect of the Wild, Greater Nature Protection Potions; Major Mana Potions.</li>
+<li>Assign the one or two far-out ranged for Lightning.</li>
+<li>Bloodlust, potions and every cooldown for Dreamless Waking.</li>
+<li>Plan for 5–6 healers; Greater Nature Protection Potions.</li>
+</ul>
+<h2>What changed from our old guide</h2>
+<ul>
+<li><strong>Stacking:</strong> we said spread alone or in pairs ~15 yd apart. The video stacks everyone in one group, with only one or two ranged far out for the Lightning.</li>
+<li><strong>Tank swap:</strong> we said every two Breath stacks; the video swaps on every Breath.</li>
+<li><strong>Brambles:</strong> everyone breaks them (not just ranged); no stuns since 16 Dec.</li>
+<li>New: exact timings (Brambles 0:30 then every 51 s, Dream ~0:51, Waking ~1:26) and the tank spots south of him.</li>
 </ul>
 <h2>Sources</h2>
 <ul>
+<li><a href="https://wowfguides.com/hyjal-summit/nythus/" target="_blank" rel="noopener">WoWF Guides: Nythus the Dreambound</a> (narrated 3D walkthrough)</li>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10–16 December 2026</a></li>
+<li><a href="https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276" target="_blank" rel="noopener">Wowhead: Additional changes to the last two Hyjal bosses</a></li>
 <li><a href="https://conquestcapped.com/guides/wow-forever/nythus-the-dreambound/" target="_blank" rel="noopener">Conquest Capped: Nythus the Dreambound</a></li>
 <li><a href="https://umbralmarket.com/forever/guides/hyjal-summit/nythus-the-dreambound" target="_blank" rel="noopener">Umbral Market: Nythus the Dreambound</a></li>
-<li><a href="https://bytetavern.com/wow-forever-hyjal-summit-raid-guide/" target="_blank" rel="noopener">ByteTavern: Hyjal Summit guide</a></li>
 </ul>
 </main>
 <footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
